@@ -1,0 +1,27 @@
+{
+  "lemma": "insula",
+  "betekenis": "eiland",
+  "declinatie": 1,
+  "vormen": {
+    "nominativus": {
+      "ev": "insula",
+      "mv": "insulae"
+    },
+    "genitivus": {
+      "ev": "insulae",
+      "mv": "insulārum"
+    },
+    "dativus": {
+      "ev": "insulae",
+      "mv": "insulīs"
+    },
+    "accusativus": {
+      "ev": "insulam",
+      "mv": "insulās"
+    },
+    "ablativus": {
+      "ev": "insulā",
+      "mv": "insulīs"
+    }
+  }
+}

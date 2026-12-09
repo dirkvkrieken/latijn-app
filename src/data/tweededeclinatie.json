@@ -1,0 +1,30 @@
+{
+  "lemma": "amīcus",
+  "betekenis": "vriend",
+  "declinatie": 1,
+  "vormen": {
+    "nominativus": {
+      "ev": "amīcus",
+      "mv": "amīcī"
+    },
+    "genitivus": {
+      "ev": "amīcī",
+      "mv": "amīcōrum"
+    },
+    "dativus": {
+      "ev": "amīcō",
+      "mv": "amīcīs"
+    },
+    "accusativus": {
+      "ev": "amīcum",
+      "mv": "amīcōs"
+    },
+    "ablativus": {
+      "ev": "amīcō",
+      "mv": "amīcīs"
+    },
+    "vocativus": {
+      "ev": "amīce"
+    }
+  }
+}
